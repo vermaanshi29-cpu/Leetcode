@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0241-different-ways-to-add-parentheses](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Tree
 |  |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Recursion
 |  |
 | ------- |
@@ -269,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0739-daily-temperatures) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
