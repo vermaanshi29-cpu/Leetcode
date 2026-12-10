@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0079-word-search) |
+| [0125-valid-palindrome](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0241-different-ways-to-add-parentheses](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/vermaanshi29-cpu/Leetcode/tree/master/1143-longest-common-subsequence) |
